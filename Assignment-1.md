@@ -9,5 +9,5 @@
 
 
 ### Video Presentation:
-ERD Organization:   https://youtu.be/sJmkcstb6UA
-ERD UUM SUPERVISOR: https://youtu.be/qNzZPoA1zJ4
+> ERD Organization:   https://youtu.be/sJmkcstb6UA
+> ERD UUM SUPERVISOR: https://youtu.be/qNzZPoA1zJ4
