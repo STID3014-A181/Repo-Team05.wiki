@@ -5,3 +5,9 @@
 
 # **PRAK02**
 ![PRAK02](https://user-images.githubusercontent.com/43392786/48853296-272a1680-edea-11e8-9aea-05066d797e48.png)
+
+
+
+###Video Presentation:
+ERD Organization:   https://youtu.be/sJmkcstb6UA
+ERD UUM SUPERVISOR: https://youtu.be/qNzZPoA1zJ4
