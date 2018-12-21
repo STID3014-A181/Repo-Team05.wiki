@@ -227,5 +227,7 @@ MatricNo | Total_A | Total_B | Total_C | Total_D | Total_E | Total_F | Total_G |
 240884 | 9.5/10 | 9/10 | 3/3 | 9/10 | 1/2 | 3/3 | 2/2 | 4/4 | 1/4 | 8/10 | 2/2 | 51.5/60=85.8% |
 250990 |10/10 | 9/10 | 2/3 | 10/10 | 0/2 | 2.5/3 | 1/2 | 3.5/4 | 4/4 | 9/10 | 2/2 |53/60=88% |
 
-
+### Video Presentation:
+<br/> UNF, 1NF, 2NF, 3NF UUM Supervisor:   https://youtu.be/vZaZ6LzgzMU <br/>
+<br/> UNF 1NF 2NF 3NF Organization     :   https://youtu.be/w33bxdxP5Ow <br/>
 
