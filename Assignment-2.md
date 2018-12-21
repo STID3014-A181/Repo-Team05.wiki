@@ -158,6 +158,8 @@ Pr001 | 10/10|
 Pr001 | 7/10|
 
 
+***PRK 02***
+
 **Unnormalized Form (UNF)**
 
 Staff_ID | LecturerName | MatricNo | StudentName |Organization | Semester | Code_Sem | Session | Date | Total_A | Total_B | Total_C | Total_D | Total_E | Total_F | Total_G | Total_H | Total_I | Total_J | Total_K | Grand_Total
@@ -224,4 +226,6 @@ MatricNo | Total_A | Total_B | Total_C | Total_D | Total_E | Total_F | Total_G |
 250774 |7.5/10 | 6/10 | 3/3 | 9/10 | 2/2 | 2/3 | 1/2 | 4/4 | 2/4 | 8/10 | 2/2 | 46.5/60=77.5% |
 240884 | 9.5/10 | 9/10 | 3/3 | 9/10 | 1/2 | 3/3 | 2/2 | 4/4 | 1/4 | 8/10 | 2/2 | 51.5/60=85.8% |
 250990 |10/10 | 9/10 | 2/3 | 10/10 | 0/2 | 2.5/3 | 1/2 | 3.5/4 | 4/4 | 9/10 | 2/2 |53/60=88% |
+
+
 
