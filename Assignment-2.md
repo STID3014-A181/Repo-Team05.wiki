@@ -1,6 +1,6 @@
 Assignment 2
 
-UNF
+UNF (PRK 01)
 
 MatricNo. | Student Name | Semester | Organization | Session| Staff_ID | Lecturer Name | Officer_ID|Officer Name|Date | Knowledge_ID|Verbal_ID| Written_ID|Social_ID|Values_ID|Lifelong_ID|Practical_ID|Problem_ID |Total_A| Total_B | Total_C | Total_D |  Total_E | Total_F | Total_G | Total_H | Question 1|Question 2| Question 3|Question 4|
 --           | --        | -- | -- | -- | -- | -- | -- | -- | -- | -- |-- | -- | --|-- |-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
@@ -156,3 +156,72 @@ Problem_ID | Total_H |
 Pr001 | 9/10|
 Pr001 | 10/10|
 Pr001 | 7/10|
+
+
+**Unnormalized Form (UNF)**
+
+Staff_ID | LecturerName | MatricNo | StudentName |Organization | Semester | Code_Sem | Session | Date | Total_A | Total_B | Total_C | Total_D | Total_E | Total_F | Total_G | Total_H | Total_I | Total_J | Total_K | Grand_Total
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+7204 | Shaqiri | 250774  | Ali | Sterk Production Sdn. Bhd. | 8 | A181| 2018/2019 | 25 November | 7.5/10 | 6/10 | 3/3 | 9/10 | 2/2 | 2/3 | 1/2 | 4/4 | 2/4 | 8/10 | 2/2 | 46.5/60=77.5%
+7210 | Abidin | 240884  | Abu | Permodalan Nasional Berhad | 7 | A181| 2018/2019 | 10 October | 9.5/10 | 9/10 | 3/3 | 9/10 | 1/2 | 3/3 | 2/2 | 4/4 | 1/4 | 8/10 | 2/2 | 51.5/60=85.8%
+7220 | Shima | 250990  | Amin | Telekom Malaysia (TM) | 7 | A181 | 2018/2019 | 20 October | 10/10 | 9/10 | 2/3 | 10/10 | 0/2 | 2.5/3 | 1/2 | 3.5/4 | 4/4 | 9/10 | 2/2 | 53/60=88%
+
+
+
+**1 Normalized Form (1NF)**
+
+Staff_ID | LecturerName | MatricNo | StudentName | Organization | Semester | Code_Sem | Session | Date | Total_A | Total_B | Total_C | Total_D | Total_E | Total_F | Total_G | Total_H | Total_I | Total_J | Total_K | Grand_Total
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+7204 | Shaqiri | 250774  | Ali | Sterk Production Sdn. Bhd. | 8 | A181| 2018/2019 | 25 November | 7.5/10 | 6/10 | 3/3 | 9/10 | 2/2 | 2/3 | 1/2 | 4/4 | 2/4 | 8/10 | 2/2 | 46.5/60=77.5%
+7210 | Abidin | 240884  | Abu | Permodalan Nasional Berhad | 7 | A181| 2018/2019 | 10 October | 9.5/10 | 9/10 | 3/3 | 9/10 | 1/2 | 3/3 | 2/2 | 4/4 | 1/4 | 8/10 | 2/2 | 51.5/60=85.8%
+7220 | Shima | 250990  | Amin | Telekom Malaysia (TM) | 7 | A181 | 2018/2019 | 20 October | 10/10 | 9/10 | 2/3 | 10/10 | 0/2 | 2.5/3 | 1/2 | 3.5/4 | 4/4 | 9/10 | 2/2 | 53/60=88%
+
+
+**2 Normalized Form (2NF)**
+
+Staff_ID | LecturerName | Date |
+-- | -- | -- | 
+7204 | Shaqiri | 25 November |
+7210 | Abidin | 10 October | 
+7220 | Shima | 20 October | 
+
+MatricNo | StudentName | Organization | Semester | Code_Sem | Session | 
+-- | -- | -- | -- | -- | -- | 
+250774  | Ali | Sterk Production Sdn. Bhd. | 8 | A181| 2018/2019 | 
+240884  | Abu | Permodalan Nasional Berhad | 7 | A181| 2018/2019 |
+250990  | Amin | Telekom Malaysia (TM) | 7 | A181 | 2018/2019 | 
+
+
+MatricNo | Total_A | Total_B | Total_C | Total_D | Total_E | Total_F | Total_G | Total_H | Total_I | Total_J | Total_K | 
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | 
+250774 |7.5/10 | 6/10 | 3/3 | 9/10 | 2/2 | 2/3 | 1/2 | 4/4 | 2/4 | 8/10 | 2/2 | 
+240884 | 9.5/10 | 9/10 | 3/3 | 9/10 | 1/2 | 3/3 | 2/2 | 4/4 | 1/4 | 8/10 | 2/2 | 
+250990 |10/10 | 9/10 | 2/3 | 10/10 | 0/2 | 2.5/3 | 1/2 | 3.5/4 | 4/4 | 9/10 | 2/2 |
+
+MatricNo | Grand_Total |
+ | -- |  -- | 
+250774 | 46.5/60=77.5% |
+240884 | 51.5/60=85.8% |
+250990 |53/60=88% |
+
+
+**3 Normalized Form (NF)**
+
+Staff_ID | LecturerName | Date |
+-- | -- | -- | 
+7204 | Shaqiri | 25 November |
+7210 | Abidin | 10 October | 
+7220 | Shima | 20 October | 
+
+MatricNo | StudentName | Organization | Semester | Code_Sem | Session | 
+-- | -- | -- | -- | -- | -- | 
+250774  | Ali | Sterk Production Sdn. Bhd. | 8 | A181| 2018/2019 | 
+240884  | Abu | Permodalan Nasional Berhad | 7 | A181| 2018/2019 |
+250990  | Amin | Telekom Malaysia (TM) | 7 | A181 | 2018/2019 | 
+
+MatricNo | Total_A | Total_B | Total_C | Total_D | Total_E | Total_F | Total_G | Total_H | Total_I | Total_J | Total_K | Grand_Total |
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- |  -- | 
+250774 |7.5/10 | 6/10 | 3/3 | 9/10 | 2/2 | 2/3 | 1/2 | 4/4 | 2/4 | 8/10 | 2/2 | 46.5/60=77.5% |
+240884 | 9.5/10 | 9/10 | 3/3 | 9/10 | 1/2 | 3/3 | 2/2 | 4/4 | 1/4 | 8/10 | 2/2 | 51.5/60=85.8% |
+250990 |10/10 | 9/10 | 2/3 | 10/10 | 0/2 | 2.5/3 | 1/2 | 3.5/4 | 4/4 | 9/10 | 2/2 |53/60=88% |
+
