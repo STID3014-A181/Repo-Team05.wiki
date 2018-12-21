@@ -7,13 +7,13 @@ https://github.com/STID3014-A181/Repo-Team05/blob/master/DATABASE%20CODE.docx
 
 https://github.com/STID3014-A181/Repo-Team05/blob/master/DATABASE%20CODE%20FOR%20PRAK02.docx
 
-### JAVA CODE
+JAVA CODE
 https://github.com/STID3014-A181/Repo-Team05/blob/master/JAVA%20CODE.docx
 
-### OUTPUT CODE
+OUTPUT CODE
 https://github.com/STID3014-A181/Repo-Team05/blob/master/OUTPUT%20CODING.docx
 
-### FILE JAVA
+FILE JAVA
 https://github.com/STID3014-A181/Repo-Team05/blob/master/java%20code.zip
 
 ### Video presentation:
