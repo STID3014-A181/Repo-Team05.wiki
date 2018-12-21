@@ -1,3 +1,5 @@
+DATABASE CODE FOR PRAK02
+
 CREATE TABLE Student
 (
 MatrixNo int NOT NULL,
