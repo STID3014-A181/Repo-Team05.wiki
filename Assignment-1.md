@@ -1,3 +1,5 @@
-Assignment1
+![PRAK01](https://user-images.githubusercontent.com/43392786/48853324-34470580-edea-11e8-95a8-557de43074cf.png)
 
-![](https://github.com/orgs/STID3014-A181/teams/team05/discussions/8)
+
+
+![PRAK02](https://user-images.githubusercontent.com/43392786/48853296-272a1680-edea-11e8-9aea-05066d797e48.png)
